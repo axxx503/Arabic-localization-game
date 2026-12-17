@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="assets/hero_banner.png" alt="Smart Arabic Game Localization Framework V4" width="100%" />
+<img src="assets/hero_banner.png" alt="Smart Arabic Game Localization Framework V5" width="100%" />
 
 <br/><br/>
 
 [![License: Non-Commercial / Custom](https://img.shields.io/badge/License-Non--Commercial-DC2626?style=for-the-badge)](LICENSE)
-[![Framework: V4](https://img.shields.io/badge/Framework-V4-10B981?style=for-the-badge)](prompts/)
+[![Framework: V5](https://img.shields.io/badge/Framework-V5-10B981?style=for-the-badge)](prompts/)
 [![IDE: Google Antigravity](https://img.shields.io/badge/IDE-Google%20Antigravity-0284C7?style=for-the-badge)](https://deepmind.google)
 [![Python Toolkit](https://img.shields.io/badge/Python-Toolkit-F59E0B?style=for-the-badge)](toolkit/)
 
-# 🎮 مشروع وأداة التعريب الذكي للألعاب بالذكاء الاصطناعي
-### Smart Arabic Game Localization Framework *(Antigravity IDE • ChatGPT Codex • Claude Code)*
+# 🎮 مشروع وأداة التعريب الذكي للألعاب بالذكاء الاصطناعي (V5)
+### Smart Arabic Game Localization Framework V5 *(Antigravity IDE • ChatGPT Codex • Claude Code)*
 
 </div>
 
@@ -49,19 +49,20 @@
 
 ---
 
-## 🌟 نظرة عامة على المشروع
+## 🌟 نظرة عامة على المشروع (الإصدار الخامس — V5)
 
-مشروع يقدّم منهجية هندسية متكاملة + برومبت ذكي شامل + مهارة جاهزة (`Skill`) + أدوات بايثون آلية لتعريب الألعاب بالكامل داخل اللعبة نفسها من الصفر، دون الحاجة إلى خبرة مسبقة في الهندسة العكسية أو معرفة عميقة بمحرك اللعبة.
+يقدّم **الإصدار الخامس (`V5`)** منهجية هندسية متكاملة + برومبت ذكي شامل + مهارة جاهزة (`Skill`) + أدوات بايثون آلية لتعريب الألعاب بالكامل داخل اللعبة نفسها من الصفر، دون الحاجة إلى خبرة مسبقة في الهندسة العكسية أو معرفة عميقة بمحرك اللعبة — مع دورة عمل كاملة تغطي **الفتح والفحص، التعريب وهندسة الخطوط، ثم الإغلاق وإعادة الحزم أو التشغيل الطبقي**.
 
 <div align="center">
   <img src="assets/platforms_engines_banner.png" alt="Supported Platforms, Game Engines & AI Agents" width="100%" />
 </div>
 
-### ✨ الميزات الأساسية للإطار
-1. **بروتوكول توفير الموارد (`Zero-Waste Protocol`):** نظام تشغيل صامت يمنع استنزاف الذاكرة والـ Tokens، ويعتمد على السجلات المختصرة.
-2. **التوجيه الذكي للمحركات والأدوات:** دعم تلقائي لاستخراج وفحص أصول أشهر المحركات (`Unity`, `Unreal Engine 5`, `Godot`, `GameMaker`, `Ren'Py`).
-3. **هندسة الخطوط والـ `BiDi` المتقدمة:** حل جذري لمشكلة الحروف العربية المقطوعة والمنفصلة، وحماية تامّة للمتغيرات البرمجية (`{...}`) ووسوم الواجهات (`<...>`).
-4. **بناء الحزم الخفيفة (`Object-Level Patching`):** اعتماد حزم تثبيت وإزالة نظيفة تعتمد على الكائنات المعدلة فقط دون تضخيم الحجم أو مخالفة حقوق النشر.
+### ✨ الميزات الأساسية في إصدار V5
+1. **الاكتشاف التلقائي الشامل (`Auto-Discovery & Routing`):** يتعرّف تلقائياً على نوع اللعبة، المحرك (`Unity`, `Unreal Engine 5`, `Godot`, `GameMaker`, `Ren'Py` وغيرها)، ونوع الحزمة أو المنصة، ويحدد المسار الأنسب للفك والتجهيز والإغلاق.
+2. **حكم الإغلاق وإعادة الحزم لكل منصة (`Repack / Rebuild / LayeredFS`):** يوضّح لكل جهاز ومنصة (`PS4`, `PS3`, `PS2`, `PSP`, `Switch`, `Wii U`, `Wii & GameCube`, `3DS`, و`Android APK`) هل تحتاج الملفات إلى إعادة إغلاق/توقيع أم يكفي مسار التشغيل الطبقي (`LayeredFS / Mod / Patch`)، مع الأدوات وعبارات البحث الجاهزة.
+3. **بروتوكول توفير الموارد (`Zero-Waste Protocol`):** نظام تشغيل منظم يمنع استنزاف الذاكرة والـ Tokens، ويعتمد على السجلات المختصرة والاستئناف الذكي.
+4. **هندسة الخطوط والـ `BiDi` المتقدمة:** حل جذري لمشكلة الحروف العربية المقطوعة والمنفصلة (بما فيها أشكال `Presentation Forms-B`)، وحماية تامّة للمتغيرات البرمجية (`{...}`) ووسوم الواجهات (`<...>`).
+5. **بناء الحزم الخفيفة (`Object-Level Patching`):** اعتماد حزم تثبيت وإزالة نظيفة تعتمد على الكائنات المعدلة فقط دون تضخيم الحجم أو مخالفة حقوق النشر.
 
 ---
 
@@ -211,6 +212,16 @@
 | **UndertaleModTool** | تعديل ملفات `data.win` لألعاب GameMaker | [GitHub Releases](https://github.com/UnderminersTeam/UndertaleModTool/releases) | GPL-3.0 |
 | **msdf-atlas-gen** | توليد أطالس خطوط SDF و MSDF عالية الدقة | [GitHub Releases](https://github.com/Chlumsky/msdf-atlas-gen/releases) | MIT |
 | **HDiffPatch** | إنشاء وتطبيق باتشات الفروقات الثنائية | [GitHub Releases](https://github.com/sisong/HDiffPatch/releases) | MIT |
+
+---
+
+## 🙏 شكر وتقدير لأصحاب المشاريع والأدوات مفتوحة المصدر
+
+لا يكتمل هذا العمل دون الاعتراف بالفضل الكامل والشكر الجزيل لجميع مطوّري ومساهمي الأدوات والمشاريع مفتوحة المصدر التي يعتمد عليها هذا الدليل وتُبنى عليها عمليات الفك والتحليل والهندسة وإعادة الحزم:
+
+- **مطوّرو أدوات محركات الألعاب (PC Engines):** الشكر لمطوّري ومجتمعات **`UnityPy`** (`K0lb3`)، و**`UABEA`** (`nesrak1`)، و**`Il2CppDumper`** (`Perfare`)، و**`repak / retoc`** (`trumank`)، و**`UE4localizationsTool`** (`amrshaheen61`)، و**`GDRETools`** (`bruvzg / GDRETools`)، و**`UndertaleModTool`** (`UnderminersTeam`)، و**`msdf-atlas-gen`** (`Chlumsky`)، و**`HDiffPatch`** (`sisong`) — مع حفظ جميع أسمائهم وروابطهم وتراخيصهم الأصلية كما في الجدول أعلاه.
+- **مطوّرو أدوات الكونسول والمحاكيات والجوال:** الشكر لكل فرق ومطوّري **`PS4PKGTool`** (`pearlxcore`)، و**`ShadPKG`** (`seregonwar`)، و**`LibOrbisPkg`** (`OpenOrbis`)، و**`shadPS4`**، و**`RPCS3`**، و**`ps3iso-utils`** (`bucanero`)، و**`PCSX2`**، و**`Open PS2 Loader`** (`ps2homebrew`)، و**`PPSSPP`** (`hrydgard`)، و**`UMDGen`**، و**`Switch-ROM-Tools`** (`tsutsen`)، و**`hactool`** (`SciresM`)، و**`Atmosphère`** (`Atmosphere-NX`)، و**`Cemu`** (`cemu-project`)، و**`NUSPacker`** (`ihaveamac`)، و**`Wiimms ISO Tools`** (`Wiimm`)، و**`Dolphin`**، و**`GodMode9`** (`d0k3`)، و**`Luma3DS`** (`LumaTeam`)، و**`Project_CTR`** (`3DSGuy`)، و**`3dstool`** (`dnasdw`)، و**`Apktool`** (`iBotPeaches`)، و**`uber-apk-signer`** (`patrickfav`).
+- **تنبيه التراخيص:** تبقى جميع هذه الأدوات والمشاريع خاضعة لتراخيصها الأصلية وحقوق مطوّريها بالكامل.
 
 ---
 
