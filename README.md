@@ -1,9 +1,18 @@
-# 🎮 مشروع وأداة التعريب الذكي للألعاب بالذكاء الاصطناعي
-## Smart Arabic Game Localization Framework(Antigravity IDE ChatGPT Codex Claude Code)
+<div align="center">
 
-[![License: Non-Commercial / Custom](https://img.shields.io/badge/License-Non--Commercial-red.svg)](LICENSE)
-[![IDE: Google Antigravity](https://img.shields.io/badge/IDE-Google%20Antigravity-blue.svg)](https://deepmind.google)
-[![Python Toolkit](https://img.shields.io/badge/Python-Toolkit-green.svg)](toolkit/)
+<img src="assets/hero_banner.png" alt="Smart Arabic Game Localization Framework V4" width="100%" />
+
+<br/><br/>
+
+[![License: Non-Commercial / Custom](https://img.shields.io/badge/License-Non--Commercial-DC2626?style=for-the-badge)](LICENSE)
+[![Framework: V4](https://img.shields.io/badge/Framework-V4-10B981?style=for-the-badge)](prompts/)
+[![IDE: Google Antigravity](https://img.shields.io/badge/IDE-Google%20Antigravity-0284C7?style=for-the-badge)](https://deepmind.google)
+[![Python Toolkit](https://img.shields.io/badge/Python-Toolkit-F59E0B?style=for-the-badge)](toolkit/)
+
+# 🎮 مشروع وأداة التعريب الذكي للألعاب بالذكاء الاصطناعي
+### Smart Arabic Game Localization Framework *(Antigravity IDE • ChatGPT Codex • Claude Code)*
+
+</div>
 
 ---
 
@@ -20,22 +29,46 @@
 
 ---
 
+## 🎬 شرح طريقة الاستخدام خطوة بخطوة (فيديو عملي كامل)
+
+<div align="center">
+  <a href="https://youtu.be/S_4AL7DFWuQ" target="_blank">
+    <img src="assets/video_tutorial_thumb.png" alt="شرح طريقة الاستخدام خطوة بخطوة — فيديو عملي كامل" width="88%" />
+  </a>
+  <p><strong>اضغط على الصورة أعلاه لمشاهدة الشرح العملي الكامل:</strong> <a href="https://youtu.be/S_4AL7DFWuQ">https://youtu.be/S_4AL7DFWuQ</a></p>
+</div>
+
+| التوقيت | المحور المشروح في الفيديو |
+| :--- | :--- |
+| **`00:00`** | الأجهزة والمنصات المدعومة (`PC`, الكونسول، المحاكيات، والجوال) |
+| **`00:23`** | التحميل والتشغيل لأول مرة وإعطاء مسار اللعبة |
+| **`01:32`** | الإعدادات والوضع الاحترافي |
+| **`02:33`** | الأداء وتجهيز ملفات الكونسول |
+| **`03:46`** | التجربة داخل اللعبة وحل المشاكل الشائعة |
+| **`04:24`** | إكمال التعريب وبناء الحزمة النهائية |
+
+---
+
 ## 🌟 نظرة عامة على المشروع
 
 مشروع يقدّم منهجية هندسية متكاملة + برومبت ذكي شامل + مهارة جاهزة (`Skill`) + أدوات بايثون آلية لتعريب الألعاب بالكامل داخل اللعبة نفسها من الصفر، دون الحاجة إلى خبرة مسبقة في الهندسة العكسية أو معرفة عميقة بمحرك اللعبة.
 
+<div align="center">
+  <img src="assets/platforms_engines_banner.png" alt="Supported Platforms, Game Engines & AI Agents" width="100%" />
+</div>
+
 ### ✨ الميزات الأساسية للإطار
-1. **بروتوكول توفير الموارد (Zero-Waste Protocol):** نظام تشغيل صامت يمنع استنزاف الذاكرة والـ Tokens، ويعتمد على السجلات المختصرة.
-2. **التوجيه الذكي للمحركات والأدوات:** دعم تلقائي لاستخراج وفحص أصول أشهر المحركات (Unity, Unreal Engine 5, Godot, GameMaker, Ren'Py).
-3. **هندسة الخطوط والـ BiDi المتقدمة:** حل جذري لمشكلة الحروف العربية المقطوعة والمنفصلة، وحماية تامّة للمتغيرات البرمجية (`{...}`) ووسوم الواجهات (`<...>`).
-4. **بناء الحزم الخفيفة (Object-Level Patching):** اعتماد حزم تثبيت وإزالة نظيفة تعتمد على الكائنات المعدلة فقط دون تضخيم الحجم أو مخالفة حقوق النشر.
+1. **بروتوكول توفير الموارد (`Zero-Waste Protocol`):** نظام تشغيل صامت يمنع استنزاف الذاكرة والـ Tokens، ويعتمد على السجلات المختصرة.
+2. **التوجيه الذكي للمحركات والأدوات:** دعم تلقائي لاستخراج وفحص أصول أشهر المحركات (`Unity`, `Unreal Engine 5`, `Godot`, `GameMaker`, `Ren'Py`).
+3. **هندسة الخطوط والـ `BiDi` المتقدمة:** حل جذري لمشكلة الحروف العربية المقطوعة والمنفصلة، وحماية تامّة للمتغيرات البرمجية (`{...}`) ووسوم الواجهات (`<...>`).
+4. **بناء الحزم الخفيفة (`Object-Level Patching`):** اعتماد حزم تثبيت وإزالة نظيفة تعتمد على الكائنات المعدلة فقط دون تضخيم الحجم أو مخالفة حقوق النشر.
 
 ---
 
 ## 🚀 طريقة الاستخدام خطوة بخطوة
 
-1. **تحميل البرومبت:** احصل على ملف البرومبت النصي من مجلد `prompts/` أو من قسم الإصدارات (`Releases`).
-2. **فتح البيئة:** افتح **ChatGPT Codex او Claude Google Antigravity IDE**.
+1. **تحميل البرومبت:** احصل على ملف البرومبت النصي من مجلد [`prompts/`](prompts/) أو من قسم الإصدارات (`Releases`).
+2. **فتح البيئة:** افتح **Google Antigravity IDE** أو **ChatGPT Codex** أو **Claude Code**.
 3. **لصق المسار:** ضع مسار مجلد اللعبة في المكان المخصص أول البرومبت:
    ```text
    مسار اللعبة [C:\Program Files (x86)\Steam\steamapps\common\YourGame]
@@ -44,9 +77,9 @@
 
 ---
 
-## 🕹️ تعريب ألعاب الكونسل والمحاكيات (Emulators & Consoles)
+## 🕹️ تعريب ألعاب الكونسل والمحاكيات والجوال (Consoles, Emulators & Mobile)
 
-بالإضافة إلى الدعم الأساسي لألعاب الحاسب الشخصي (**PC**)، يتيح لك الإطار إمكانية تعريب **ألعاب الكونسل المعدلة** و**ألعاب المحاكيات** بكل سهولة. 
+بالإضافة إلى الدعم الأساسي لألعاب الحاسب الشخصي (**PC**)، يتيح لك الإطار إمكانية تعريب **ألعاب الكونسل المعدلة** و**ألعاب المحاكيات** و**الجوال** بكل سهولة.
 
 > **الفكرة العامة:** يتم جلب ملفات اللعبة إلى جهاز الـ PC، وفك حزمتها أو استخراجها باستخدام أدوات التفكيك المخصصة، ثم إعطاء مسار المجلد المستخرج للذكاء الاصطناعي ليتولى هندسة الخطوط والترجمة، وبعد الانتهاء يتم إعادة حزمها وتثبيتها.
 
@@ -55,7 +88,7 @@
   * **الأداة:** `PS4 PKG Tool / shadPKG`
   * **الوظيفة:** فحص، تحليل، وفك ملفات PKG الخاصة بألعاب PS4 واستخراج محتويات مجلد اللعبة.
   * **رابط التحميل الرسمي:** [PS4PKGTool GitHub Releases](https://github.com/pearlxcore/PS4PKGTool)
-  * **كلمات البحث للتعلم (YouTube / Google):** `PS4 PKG extraction guide`, `how to unpack ps4 game pkg file`
+  * **كلمات البحث للتعلم:** `PS4 PKG extraction guide`, `how to unpack ps4 game pkg file`
 
 * **PlayStation 3 (PS3):**
   * **الأداة:** `PS3 Decrypter / EDAT Tool`
@@ -72,7 +105,7 @@
 
 * **Nintendo Wii U:**
   * **الأداة:** `Cemu / NUS Downloader / U-King Tools`
-  * **الوظيفة:** إدارة وفك ملفات العاب Wii U وتفكيك صيغ `WUD`/`WUX` أو المجلدات المشفرة (NUS).
+  * **الوظيفة:** إدارة وفك ملفات ألعاب Wii U وتفكيك صيغ `WUD`/`WUX` أو المجلدات المشفرة (NUS).
   * **رابط التحميل الرسمي:** [Cemu Emulator GitHub](https://github.com/cemu-project/Cemu)
   * **كلمات البحث للتعلم:** `Cemu wii u game extraction tool`, `how to decrypt wii u nus files`
 
@@ -104,16 +137,17 @@
 | **GDRETools (gdsdecomp)** | فك حزم ألعاب Godot (`.pck`) | [GitHub Releases](https://github.com/bruvzg/gdsdecomp/releases) | MIT |
 | **UndertaleModTool** | تعديل ملفات `data.win` لألعاب GameMaker | [GitHub Releases](https://github.com/UnderminersTeam/UndertaleModTool/releases) | GPL-3.0 |
 | **msdf-atlas-gen** | توليد أطالس خطوط SDF و MSDF عالية الدقة | [GitHub Releases](https://github.com/Chlumsky/msdf-atlas-gen/releases) | MIT |
-- **HDiffPatch** | إنشاء وتطبيق باتشات الفروقات الثنائية | [GitHub Releases](https://github.com/sisong/HDiffPatch/releases) | MIT |
+| **HDiffPatch** | إنشاء وتطبيق باتشات الفروقات الثنائية | [GitHub Releases](https://github.com/sisong/HDiffPatch/releases) | MIT |
 
 ---
 
 ## 📂 هيكل المستودع (Repository Structure)
 
 ```text
-smart-arabic-game-localization/
+Arabic-localization-game/
 ├── README.md               # الدليل الشامل للمشروع (هذا الملف)
 ├── LICENSE                 # شروط الاستخدام وحقوق الملكية
+├── assets/                 # الهوية البصرية (البانر، مخطط المنصات، صورة الشرح)
 ├── prompts/                # ملفات البرومبت الذكي (نسخ عربية وإنجليزية)
 ├── antigravity-skill/      # مهارات Google Antigravity IDE الجاهزة
 ├── toolkit/                # أدوات بايثون (تشكيل، BiDi، دمج خطوط)
